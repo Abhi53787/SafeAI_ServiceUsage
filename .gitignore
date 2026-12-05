@@ -1,0 +1,14 @@
+# Installed dependencies
+node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Python and pytest artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+# TypeScript incremental build state
+frontend/tsconfig.tsbuildinfo

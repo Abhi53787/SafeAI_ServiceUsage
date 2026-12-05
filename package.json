@@ -1,0 +1,1 @@
+{"name":"service-usage-ops","private":true,"scripts":{"dev":"node dev.mjs","test:backend":"python -m pytest backend/test_app.py -q"}}
