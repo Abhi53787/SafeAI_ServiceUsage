@@ -1,0 +1,6 @@
+[
+  "backend/test_app.py::test_dataset_cleaning_preserves_raw_and_deduplicates_analysis",
+  "backend/test_app.py::test_filters_and_summary_exclude_unresolved_service",
+  "backend/test_app.py::test_null_latency_and_negative_cost_are_field_level_exclusions",
+  "backend/test_app.py::test_search_degradation_is_detected"
+]
